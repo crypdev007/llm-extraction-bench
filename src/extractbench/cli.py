@@ -13,7 +13,14 @@ from dotenv import load_dotenv
 
 from .benchmark import load_pricing, run, save, summarize, to_markdown
 from .dataset import load_dataset
-from .extractors import build_extractor
+from .extractors import Extractor, build_extractor
+
+
+def _extractor(spec: str) -> Extractor:
+    try:
+        return build_extractor(spec)
+    except Exception as e:  # missing SDK or API key
+        sys.exit(f"Cannot create extractor '{spec}': {e}\nInstall the provider extra and set its API key in .env.")
 
 
 def _run(args: argparse.Namespace) -> None:
@@ -21,7 +28,7 @@ def _run(args: argparse.Namespace) -> None:
     pricing = load_pricing()
     summaries = []
     for spec in args.models:
-        extractor = build_extractor(spec)
+        extractor = _extractor(spec)
         print(f"Running {extractor.name} on {len(examples)} documents...", file=sys.stderr)
         results = run(extractor, examples, args.concurrency)
         save(results, args.out)
@@ -35,7 +42,7 @@ def _run(args: argparse.Namespace) -> None:
 
 
 def _extract(args: argparse.Namespace) -> None:
-    out = build_extractor(args.model).extract(args.file.read_text(encoding="utf-8"))
+    out = _extractor(args.model).extract(args.file.read_text(encoding="utf-8"))
     if out.tender is None:
         sys.exit(f"Extraction failed: {out.error}")
     print(json.dumps(out.tender.model_dump(mode="json"), indent=2, ensure_ascii=False))
