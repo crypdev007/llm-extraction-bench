@@ -7,6 +7,11 @@ A regex baseline shows what you would get without an LLM.
 
 [![CI](https://github.com/crypdev007/2/actions/workflows/ci.yml/badge.svg)](https://github.com/crypdev007/2/actions/workflows/ci.yml)
 
+![A tender notice and the validated JSON extracted from it](docs/extract-example.png)
+
+<sub>Real output of `extractbench extract` with the offline regex baseline. LLM models return the same
+Pydantic-validated schema.</sub>
+
 ## Why tenders?
 
 Public tenders are a realistic extraction problem: free-form notices, forwarded emails, tables, OCR noise,
@@ -53,6 +58,8 @@ flowchart LR
 ## Results
 
 Baseline, reproducible without API keys (`extractbench run --models baseline`):
+
+<img src="docs/benchmark-run.png" alt="extractbench run output" width="720">
 
 | Model | Field accuracy | Perfect docs | Failures | p50 latency | Cost / 1k docs |
 |---|---|---|---|---|---|
