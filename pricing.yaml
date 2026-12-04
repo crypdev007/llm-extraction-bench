@@ -1,0 +1,17 @@
+# USD per million tokens, used for the "Cost / 1k docs" column.
+# Prices change often: check each provider's pricing page and fill in the models you benchmark.
+# A model without both prices shows "–" in the report.
+#
+# Key = the exact --models value you pass to `extractbench run`.
+
+openai/gpt-4o-mini:
+  input_per_mtok: null
+  output_per_mtok: null
+
+anthropic/claude-haiku-5-5:
+  input_per_mtok: null
+  output_per_mtok: null
+
+google/gemini-2.5-flash:
+  input_per_mtok: null
+  output_per_mtok: null
