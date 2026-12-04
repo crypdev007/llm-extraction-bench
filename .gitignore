@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Benchmark output (commit selected reports by hand, e.g. to docs/)
+results/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

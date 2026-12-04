@@ -1,0 +1,38 @@
+[project]
+name = "extractbench"
+version = "0.1.0"
+description = "Benchmark LLMs on structured extraction: accuracy, latency and cost of turning messy tender documents into validated JSON."
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.7",
+  "instructor>=1.7",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.50"]
+anthropic = ["anthropic>=0.40"]
+google = ["google-genai>=1.0"]
+all = ["extractbench[openai,anthropic,google]"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+extractbench = "extractbench.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
