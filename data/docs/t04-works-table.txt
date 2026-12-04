@@ -1,0 +1,19 @@
+CONTRACT NOTICE – WORKS
+
+| Field                    | Value                                              |
+|--------------------------|----------------------------------------------------|
+| Contracting authority    | Port of Valmara Authority                          |
+| Notice number            | PVA-W-2027-007                                     |
+| Title                    | Extension of Quay 4 and dredging of berth access   |
+| Location                 | Valmara, Portugal                                  |
+| Estimated value          | EUR 12,400,000 excl. VAT                           |
+| Performance guarantee    | 5% of contract value                               |
+| Deadline for tenders     | 30.04.2027, 16:00 WET                              |
+| Contact                  | works.procurement@valmaraport.example              |
+
+Selection criteria
+1. Minimum annual turnover of EUR 25 million in each of the last three years
+2. At least two completed marine construction contracts above EUR 8 million
+3. ISO 9001 and ISO 14001 certification
+
+Tenders must be submitted electronically via the national procurement platform.

@@ -1,0 +1,15 @@
+AMENDMENT No. 2 to RFP SC-2027-05 — Fleet telematics software
+Issued by: Sunvale County Fleet Services, Sunvale County, Arizona
+
+This amendment extends the proposal due date. All other terms remain unchanged.
+
+Original due date: February 26, 2027
+NEW due date: March 12, 2027, 3:00 PM MST
+
+Reminder of key terms:
+- Budget ceiling: $260,000 for implementation and 3 years of licences
+- Must integrate with the county's existing fuel card system (WEX)
+- Hardware devices must be FirstNet certified
+- Vendor must provide on-site training for 40 fleet staff
+
+Send proposals and questions to fleetbids@sunvalecounty.example

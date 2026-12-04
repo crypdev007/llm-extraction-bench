@@ -1,0 +1,23 @@
+NATIONAL AGENCY FOR DIGITAL SERVICES                                   Pg 1/2
+Procurement Unit
+
+INVITATION TO TENDER    ITT No. NADS/2027/112
+
+Subject : Managed Kubernetes platform and 24/7 operations for citizen-facing services
+
+The Agency intends to award a 3-year contract for a managed Kubernetes plat-
+form (min. 3 availability zones) incl. migration of 60 existing services.
+
+Indicative budget ........ EUR 1.9 million (one point nine million euros) for the full term
+Tender fee ............... EUR 150 (non-refundable)
+
+Eligibility
+  * EU-based data residency for all workloads and backups
+  * CNCF Certified Kubernetes Service Provider status
+  * ISO/IEC 27001 certification
+  * Named SRE team of at least 8 engineers
+
+Submission deadline: 9 April 2027 (23:59 CET)
+Place of delivery: Lisbon, Portugal
+Clarifications: itt-112@nads.example
+                                                                          Pg 2/2

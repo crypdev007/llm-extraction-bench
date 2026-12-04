@@ -1,0 +1,23 @@
+CITY OF RIVERTON — DEPARTMENT OF TRANSPORTATION
+REQUEST FOR PROPOSALS
+
+Title: Real-Time Bus Tracking Platform
+Reference: RFP-2027-014
+Published: 12 January 2027
+
+The City of Riverton invites proposals for the design, development and five-year maintenance of a real-time bus tracking platform, including a public mobile app and an operations dashboard.
+
+Estimated contract value: USD 480,000 (excluding taxes)
+Bid security: USD 9,600
+
+Place of performance: Riverton, Oregon, USA
+
+Mandatory requirements:
+- At least 3 completed transit or mobility software projects in the last 5 years
+- Hosting in a SOC 2 Type II certified data center
+- WCAG 2.1 AA accessibility compliance for all public interfaces
+- 24/7 support with a 4-hour response time for critical incidents
+
+Proposals must be submitted through the city e-procurement portal no later than 5:00 PM PST on March 3, 2027.
+
+Questions: procurement@riverton.example

@@ -1,0 +1,18 @@
+From: Marta Kowalski <m.kowalski@northgate-hospital.example>
+To: suppliers-list
+Subject: Fwd: Tender NH/ICT/27-03 – replacement of clinical workstations
+
+Hi all,
+
+Forwarding the tender below — please share with anyone interested.
+
+---------- Forwarded message ----------
+Northgate General Hospital is replacing 350 clinical workstations across its three sites in Leeds, United Kingdom. The lot covers supply, imaging, installation and disposal of the old devices.
+
+The maximum budget for this contract is two hundred and ten thousand pounds (GBP), VAT included.
+
+Suppliers must be authorised resellers of the proposed hardware brand, provide a 5-year on-site warranty, and certify secure data wiping (NIST 800-88) for all disposed devices.
+
+Closing date for bids: 2027-02-19 at 12:00 GMT. Late bids will not be accepted.
+Tender reference: NH/ICT/27-03
+Please send bids to tenders@northgate-hospital.example — not to me directly.

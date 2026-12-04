@@ -1,0 +1,17 @@
+AGÊNCIA PARANAENSE DE INOVAÇÃO DIGITAL (APID)
+
+Edital de Licitação nº 12/2027 – Modalidade: Concorrência
+
+Objeto: desenvolvimento de aplicativo móvel de agendamento de consultas para a rede estadual de saúde, com integração ao prontuário eletrônico.
+
+Orçamento máximo: R$ 890 mil.
+Garantia de proposta: 1% do valor estimado.
+
+Exigências técnicas:
+- Experiência comprovada em aplicativos Android e iOS com mais de 100 mil usuários
+- Conformidade com a LGPD
+- Integração via padrão HL7 FHIR
+
+Propostas até 07 de maio de 2027, 14h, exclusivamente pelo sistema de compras do Estado.
+Local de execução: Curitiba/PR
+Dúvidas: editais@apid.example
