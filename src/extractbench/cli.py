@@ -9,6 +9,8 @@ import json
 import sys
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 from .benchmark import load_pricing, run, save, summarize, to_markdown
 from .dataset import load_dataset
 from .extractors import build_extractor
@@ -40,6 +42,7 @@ def _extract(args: argparse.Namespace) -> None:
 
 
 def main(argv: list[str] | None = None) -> None:
+    load_dotenv()  # API keys from .env, if present
     parser = argparse.ArgumentParser(
         prog="extractbench", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
