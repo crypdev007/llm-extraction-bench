@@ -5,7 +5,7 @@ This project answers that with numbers: it runs several LLMs over a labelled set
 validates every output against a Pydantic schema, and compares **field-level accuracy, latency and cost**.
 A regex baseline shows what you would get without an LLM.
 
-[![CI](https://github.com/crypdev007/2/actions/workflows/ci.yml/badge.svg)](https://github.com/crypdev007/2/actions/workflows/ci.yml)
+[![CI](https://github.com/crypdev007/llm-extraction-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/crypdev007/llm-extraction-bench/actions/workflows/ci.yml)
 
 ![A tender notice and the validated JSON extracted from it](docs/extract-example.png)
 
